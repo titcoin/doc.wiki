@@ -13,3 +13,5 @@ You can find basic information about Titcoin on our homepage: https://titcoin.gi
 5. Similarly, if you want to send titcoins to somebody, you just have to copy their Titcoin address to your wallet and click on send.
 
 The nice thing about this is that it does not require any "payment processor" to be tolerant towards NSFW activities - the only requirement for making payments is that both sides have the Titcoin wallet installed, which does not require any registration!
+
+For a more detailed overview, please read https://github.com/titcoin/doc/wiki/Using-Titcoin
