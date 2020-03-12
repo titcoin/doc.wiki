@@ -20,7 +20,7 @@ For a more detailed overview, please read https://github.com/titcoin/doc/wiki/Us
 
 You can add a Titcoin to your post in two different ways:
 
-* Write a top-level comment that includes your Titcoin address
+* Write a top-level comment below your own post that includes your Titcoin address
 * Make a new submission and add the Titcoin address to the title
 * Reply to the AutoModerator comment and add your Titcoin address
 
