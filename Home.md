@@ -18,7 +18,7 @@ For a more detailed overview, please read https://github.com/titcoin/doc/wiki/Us
 
 ### How do I add a Titcoin address to my post on [/r/ShowMyTitCoin](https://www.reddit.com/r/showmytitcoin/)?
 
-You can add a Titcoin to your post in two different ways:
+You can add a Titcoin address to your post in three different ways:
 
 * Write a top-level comment below your own post that includes your Titcoin address
 * Make a new submission and add the Titcoin address to the title
