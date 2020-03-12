@@ -15,3 +15,13 @@ You can find basic information about Titcoin on our homepage: https://titcoin.gi
 The nice thing about this is that it does not require any "payment processor" to be tolerant towards NSFW activities - the only requirement for making payments is that both sides have the Titcoin wallet installed, which does not require any registration!
 
 For a more detailed overview, please read https://github.com/titcoin/doc/wiki/Using-Titcoin
+
+### How do I add a Titcoin address to my post on [/r/ShowMyTitCoin](https://www.reddit.com/r/showmytitcoin/)?
+
+You can add a Titcoin to your post in two different ways:
+
+* Write a top-level comment that includes your Titcoin address
+* Make a new submission and add the Titcoin address to the title
+* Reply to the AutoModerator comment and add your Titcoin address
+
+You only need to do this once. The friendly Titcoin robot will let you know when it has detected your address and will automatically add it to subsequent submissions you make.
