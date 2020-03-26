@@ -1,6 +1,6 @@
 # Using Titcoin
 
-Titcoin is a cryptocurrency like Bitcoin. It is exclusively run via computers on the internet, without any company behind it! In order to use Titcoin, every community member downloads the "wallet" on his/her PC and synchronizes it with the existing network. After that is done you can send and receive titcoins with other community members! No registration is necessary. We will go through this process step by step.
+Titcoin is a cryptocurrency like Bitcoin. It is entirely run by its users, without any company behind it! In order to use Titcoin, every community member downloads the "wallet" on his/her PC and synchronizes it with other users on the network. After that is done, you can send and receive titcoins! No registration is necessary. We will go through this process step by step.
 
 ## Download
 
@@ -20,7 +20,7 @@ After you have downloaded the wallet, just start the downloaded file and follow 
 
 ![](wallet-screenshots/synchronization.png)
 
-When you start the Titcoin wallet for the first time, it will synchronize with the existing Titcoin network. Over 2 GB of data will be downloaded, which can take multiple hours! The good news is that this only needs to be done once. Later, the wallet will catch up with the most recent changes in a matter of seconds.
+When you start the Titcoin wallet for the first time, it will synchronize with other Titcoin users. Over 2 GB of data will be downloaded, which can take multiple hours! The good news is that this only needs to be done once. Later, the wallet will catch up with the most recent changes in a matter of seconds.
 
 ## Receiving titcoins
 
