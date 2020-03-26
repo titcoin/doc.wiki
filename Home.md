@@ -15,3 +15,17 @@ You can find basic information about Titcoin on our homepage: https://titcoin.gi
 The nice thing about this is that it does not require any "payment processor" to be tolerant towards NSFW activities - the only requirement for making payments is that both sides have the Titcoin wallet installed, which does not require any registration!
 
 For a more detailed overview, please read https://github.com/titcoin/doc/wiki/Using-Titcoin
+
+### How to get verified on Reddit?
+
+See https://www.reddit.com/r/showmytitcoin/wiki/index
+
+### How to get verified on Discord?
+
+By verifying your Discord account, you will be added to the "Girls" group and will get access to the private girls chat.
+
+1. Write your Discord user handle on a piece of paper, e.g. **MissSexy#1234**
+2. Crumple the paper
+3. Uncrumple it
+4. Make a photo that includes your bare tits and the prepared piece of paper so that the text is readable.
+5. Send the picture to a moderator on Discord or post it in the **#nsfw** channel.
