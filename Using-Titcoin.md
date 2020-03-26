@@ -38,7 +38,7 @@ When clicking on "Request payment", a new window will appear that displays your 
 * You can use each address as many times as you want.
 * When posting your address online, make sure to indicate that it is for Titcoin (and not some other cryptocurrency)! We recommend that you write "TIT:" or "Titcoin:" before the address.
 
-Now you can copy the Titcoin address to your mobile phone or copy it to your web browser and post it somewhere online (e.g. in this subreddit, on Pornhub, Twitter etc.) in order to invite people to send you Titcoins!
+Now you can copy the Titcoin address to your mobile phone or copy it to your web browser and post it somewhere online (e.g. on Reddit, Pornhub, Twitter etc.) and ask people to send you Titcoins!
 
 ## Sending titcoins
 
