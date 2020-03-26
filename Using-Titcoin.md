@@ -16,19 +16,19 @@ After you have downloaded the wallet, just start the downloaded file and follow 
 
 ## Synchronization
 
-![](../wallet-screenshots/setup-screen.png)
+![](wallet-screenshots/setup-screen.png)
 
-![](../wallet-screenshots/synchronization.png)
+![](wallet-screenshots/synchronization.png)
 
 When you start the Titcoin wallet for the first time, it will synchronize with the existing Titcoin network. Over 2 GB of data will be downloaded, which can take multiple hours! The good news is that this only needs to be done once. Later, the wallet will catch up with the most recent changes in a matter of seconds.
 
 ## Receiving titcoins
 
-![](../wallet-screenshots/receive.png)
+![](wallet-screenshots/receive.png)
 
 In order to receive your first titcoins, go to the "Receive" tab and click on "Request payment". In the fields above you can add some info for your personal record keeping, but you don't have to.
 
-![](../wallet-screenshots/payment-request.png)
+![](wallet-screenshots/payment-request.png)
 
 When clicking on "Request payment", a new window will appear that displays your new **Titcoin address** in various formats. This is the information that other people need in order to send you titcoins.
 
@@ -42,7 +42,7 @@ Now you can copy the Titcoin address to your mobile phone or copy it to your web
 
 ## Sending titcoins
 
-![](../wallet-screenshots/send.png)
+![](wallet-screenshots/send.png)
 
 Sending titcoins is very easy once you have coins in your wallet. You need to know the Titcoin address of the recipient. Go to the "Send" tab and copy the recipient address into the "Pay to" field. Further down, you can insert the amount that you wish to send.
 
