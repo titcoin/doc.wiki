@@ -29,4 +29,4 @@ By verifying your Discord account, you will be added to the "Girls" group and wi
 If you have a Reddit account that is verified on some subreddit that requires verification, such as [r/gonewild](https://www.reddit.com/r/gonewild/) or [r/GirlsGoneBitcoin](https://www.reddit.com/r/GirlsGoneBitcoin), please send a message to the moderators of [r/ShowMyTitCoin](https://www.reddit.com/r/showmytitcoin/) that includes the following content:
 
 * Your Discord user handle, e.g. MissSexy#1234
-* A post made by you on a subreddit that requires verification
+* Link to a post made by you on a subreddit that requires verification
