@@ -4,6 +4,8 @@ You can find basic information about Titcoin on our homepage: https://titcoin.gi
 
 For a tutorial for using Titcoin, click here: https://github.com/titcoin/doc/wiki/Using-Titcoin
 
+You can join us on Reddit or Discord! :) (see the links on the homepage)
+
 ## Extended FAQ
 
 ### How to get verified on Reddit?
