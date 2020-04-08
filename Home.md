@@ -14,7 +14,7 @@ See https://www.reddit.com/r/showmytitcoin/wiki/index
 
 ### How to get verified on Discord?
 
-By verifying your Discord account you prove that you are actually a woman. You will get the following perks after verification:
+By verifying your Discord account you prove that your account is operated by a woman, or at least with the consent of a woman. You will get the following perks after verification:
 
 * Your user name will be highlighted in pink
 * Higher chances of getting tipped
@@ -23,11 +23,12 @@ By verifying your Discord account you prove that you are actually a woman. You w
 
 **Option A: Using Discord only**
 
-1. Write your Discord user handle on a piece of paper, e.g. **MissSexy#1234**
-2. Crumple the paper
-3. Uncrumple it
-4. Make a photo that includes your bare tits and the prepared piece of paper so that the text is readable.
-5. Send the picture to a moderator on Discord or post it in the **#nsfw** channel.
+1. Write your Discord user handle and the words "Titcoin Discord" on a piece of paper, e.g. **MissSexy#1234 Titcoin Discord**
+2. Make a photo so that:
+    * your bare tits are visible (no face required)
+    * the text on the prepared piece of paper is readable
+    * your hand holding the paper is visible
+3. Send the picture to a moderator on Discord or post it in the **#nsfw** channel.
 
 **Option B: Via Reddit**
 
