@@ -6,7 +6,7 @@ For a tutorial for using Titcoin, click here: https://github.com/titcoin/doc/wik
 
 You can join us on Reddit or Discord! :) (see the links on the homepage)
 
-## Extended FAQ
+## Verification
 
 ### How to get verified on Reddit?
 
@@ -14,7 +14,12 @@ See https://www.reddit.com/r/showmytitcoin/wiki/index
 
 ### How to get verified on Discord?
 
-By verifying your Discord account, you will be added to the "Girls" group and will get access to the private girls chat.
+By verifying your Discord account you prove that you are actually a woman. You will get the following perks after verification:
+
+* Your user name will be highlighted in pink
+* Higher chances of getting tipped
+* You get access to a private girls channel
+* Ability to mention @everyone
 
 **Option A: Using Discord only**
 
