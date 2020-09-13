@@ -30,15 +30,17 @@ In order to receive your first titcoins, go to the "Receive" tab and click on "R
 
 ![](wallet-screenshots/payment-request.png)
 
-When clicking on "Request payment", a new window will appear that displays your new **Titcoin address** in various formats. This is the information that other people need in order to send you titcoins.
+When clicking on "Request payment", a new window will appear that displays your new **Titcoin address** in various formats. Click on "Copy address" to copy your Titcoin address to the clipboard, and use Ctrl+V or "Right Click"+Paste to insert it in a different window. The Titcoin address is the information that other people need in order to send you titcoins!
+
+Some fun facts about Titcoin addresses:
 
 * A Titcoin address is a random string of characters, like this: "1Q2oBNFG5GhceW4sFA5UB3KEry366heAv8".
+* A Titcoin address must be copied exactly, if only one character is different it will become invalid.
 * A Titcoin address always starts with "1".
-* You can generate as many addresses or payment requests as you want.
-* You can use each address as many times as you want.
+* You can generate as many addresses or payment requests as you want. Use them to keep track of the different payments.
 * When posting your address online, make sure to indicate that it is for Titcoin (and not some other cryptocurrency)! We recommend that you write "TIT:" or "Titcoin:" before the address.
 
-Now you can copy the Titcoin address to your mobile phone or copy it to your web browser and post it somewhere online (e.g. on Reddit, Pornhub, Twitter etc.) and ask people to send you Titcoins!
+Now you can copy the Titcoin address to your mobile phone or copy it to your web browser and post it somewhere online (e.g. on Reddit, Pornhub, Twitter etc.) and ask people to send you Titcoins! If you need your Titcoin address again later, you can double-click on previous payment requests to show the address.
 
 ## Sending titcoins
 
