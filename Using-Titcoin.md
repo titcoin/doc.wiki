@@ -6,9 +6,9 @@ Titcoin is a cryptocurrency like Bitcoin. It is entirely run by its users, witho
 
 You can download the wallet from our homepage: https://titcoin.github.io/#download
 
-The wallet is available for Windows, Mac OS and Linux. Linux users have to compile the wallet themselves. Simply clicking on the right link should start the download.
+The wallet is available for Windows, Mac OS and Linux. Windows users have the option to download a full installer (which creates desktop icons etc.) or download the standalone wallet which can be run without installation.
 
-There is NO mobile wallet (Android, iOS) yet, but you only need the PC wallet in order to get a Titcoin address and to SEND titcoins. For RECEIVING titcoins, having a copy of your Titcoin address is enough. You can also use the PC of a friend or familiy member for installing the wallet if necessary.
+There is no mobile wallet (Android, iOS) yet, but we are working on it. ;)
 
 ## Installation
 
