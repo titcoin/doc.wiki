@@ -1,0 +1,67 @@
+# Trading Titcoin
+
+In this article, you will learn how to buy and sell Titcoin for real money.
+
+Buying and selling Titcoin is a two-step process:
+
+* Trade Bitcoin for real ("fiat") money on a _Bitcoin exchange_
+* Trade Bitcoin for Titcoin on an _altcoin exchange_
+
+In the following, we will go through the process of _buying_ Titcoin - selling Titcoin follows exactly the same process, just the other way round.
+
+## Step 1: Buying Bitcoin using fiat
+
+First, as a beginner you should understand that it is _not_ necessary to purchase an _entire_ Bitcoin (over $10,000 USD). People usually buy only fractions of bitcoins, for example 0,001 Bitcoin. That way, you can even buy or sell some portion of Bitcoin for 50 dollars. Buying very small portions of Bitcoin (e.g. being worth $1) is usually not affordable because sending bitcoins to a different place (step 2) can cost between $0,10 and $5,00
+
+There are hundreds of sites where you can buy Bitcoin for fiat. Some of the most popular options are:
+
+* Binance (https://www.binance.com/en)
+* Kraken (https://www.kraken.com/)
+* CoinBase (https://www.coinbase.com/)
+* LocalBitcoins https://localbitcoins.com/
+
+This list is necessarily incomplete. Many, but not all Bitcoin exchanges have so-called Know-Your-Customer (KYC) regulations, which means that you have to verify your identity in order to start trading. Privacy-wise this is unproblematic because these sites have millions of customers all around the world and nobody knows what you are going to do with your bitcoins. ;)
+
+## Step 2: Transfer your bitcoins to the altcoin exchange
+
+After you have bought some portion of Bitcoin, you can transfer them to an altcoin exchange where Titcoin can be traded for Bitcoin. Right now, this is only possible on one site:
+
+* Unnamed Exchange: https://www.unnamed.exchange
+
+In order to do so, you have to create an account on Unnamed Exchange. Unlike Bitcoin exchanges, this site does not require any personal details and the sign-up is done in a minute.
+
+1. Create an account on https://www.unnamed.exchange and sign in
+2. Go to your profile (top left corner) and select "Deposit"
+3. Click on New Deposit and select "Bitcoin (BTC)".
+4. After clicking "Next", you will see your Bitcoin deposit address, starting with "bc1". Copy this address.
+
+Now, we want to send the bitcoins that you have bought in step 1 to Unnamed Exchange. Depending on the Bitcoin exchange you chose, there will be a menu called "Withdrawal" somewhere. Initiating a Bitcoin withdrawal will ask you for a destination address. Insert your bitcoin address from Unnamed Exchange here and confirm the withdrawal.
+
+Switching back to Unnamed Exchange, after some time (10-30 minutes) you will see your Bitcoin transaction appearing in the Deposits menu. As soon as it says "Confirmed", you are ready to buy Titcoin!
+
+## Step 3: Buy Titcoin using Bitcoin
+
+When buying titcoins, you always buy them from other Titcoin users who also use Unnamed Exchange! Go to the Titcoin market on UE: https://www.unnamed.exchange/Exchange/Basic?market=TIT_BTC
+
+At the bottom, you will see menus for buying and selling TIT. Clicking on an offer at the bottom will automatically fill in the right numbers.
+
+* "Amount" is the number of titcoins that you are buying
+* "Total" is the amount of Bitcoin that you are paying.
+
+When you have made the decision to make the trade, click on "Buy TIT".
+
+## Step 4: Transfer the titcoins to your Titcoin wallet
+
+We are almost done! Now you are the proud owner of some freshly bought titcoins. In order start using Titcoin, you can finally transfer them to your Titcoin wallet. For a graphical intro about installing and using the Titcoin wallet, please read here: https://github.com/titcoin/doc/wiki/Using-Titcoin
+
+1. Go to your Titcoin wallet and click on "Receive".
+2. Type "from Unnamed Exchange" or something similar into the label field to keep track of your payment.
+3. Click on "Request payment". Copy your Titcoin address by clicking on "Copy Address".
+4. Switch back to Unnamed Exchange. In your profile, go to the "Withdrawals" menu.
+5. Click on "New Withdraw" and select Titcoin (TIT)
+6. Paste your Titcoin address into the address field.
+7. Click on the balance to transfer your whole balance to your Titcoin wallet
+8. Enter the two-factor authentication code and select "Continue"
+9. After a few minutes, your titcoins should appear in your Titcoin wallet! 
+
+We are done! :) This is how you can buy Titcoins for real money and transfer them to your Titcoin wallet.
