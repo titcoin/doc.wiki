@@ -65,3 +65,23 @@ We are almost done! Now you are the proud owner of some freshly bought titcoins.
 9. After a few minutes, your titcoins should appear in your Titcoin wallet! 
 
 We are done! :) This is how you can buy Titcoins for real money and transfer them to your Titcoin wallet.
+
+## Selling Titcoin for real money.
+
+The process of selling Titcoin is simply the reverse of what we have just done:
+
+1. Transfer your titcoins from your wallet to Unnamed Exchange by creating a "new deposit" on UE.
+2. Go to the Titcoin market (https://www.unnamed.exchange/Exchange/Basic?market=TIT_BTC) and sell your titcoins for Bitcoin
+3. Transfer your Bitcoin from UE to your favorite Bitcoin exchange, by first creating a new deposit on your Bitcoin exchange to generate a Bitcoin address, and then selecting "New Withdrawal" on UE.
+4. Sell Bitcoin for fiat money on your Bitcoin exchange.
+5. Transfer the money from the Bitcoin exchange to your bank account or credit card.
+
+## Advanced users
+
+Besides the Bitcoin market, on UE it is also possible to trade Titcoin against other cryptocurrencies, for example Dogecoin (DOGE) or Litecoin (LTC). The process is analogous to the above tutorial, you're just using e.g. Litecoin instead of Bitcoin.
+
+## Further advice
+
+* Instead of buying or selling Titcoin instantly, it can sometimes make sense to wait a bit until better offers appear on the market that have a better price.
+* You can put in your own price when buying or selling TIT, which creates a permanent buy/sell order that other users can choose from. After someone has accepted your offer, your coins will be automatically credited to your account on Unnamed Exchange.
+* It is advisable to never store any coins (Bitcoin or Titcoin) on cryptocurrency exchanges longer than possible. You should always store your coins in a software wallet on your own PC or mobile phone, where you have full control over it. Similar to the Titcoin wallet, there are also software wallets for Bitcoin.
