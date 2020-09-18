@@ -66,7 +66,7 @@ We are almost done! Now you are the proud owner of some freshly bought titcoins.
 
 We are done! :) This is how you can buy Titcoins for real money and transfer them to your Titcoin wallet.
 
-## Selling Titcoin for real money.
+## Selling Titcoin for real money
 
 The process of selling Titcoin is simply the reverse of what we have just done:
 
