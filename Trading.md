@@ -84,4 +84,4 @@ Besides the Bitcoin market, on UE it is also possible to trade Titcoin against o
 
 * Instead of buying or selling Titcoin instantly, it can sometimes make sense to wait a bit until better offers appear on the market that have a better price.
 * You can put in your own price when buying or selling TIT, which creates a permanent buy/sell order that other users can choose from. After someone has accepted your offer, your coins will be automatically credited to your account on Unnamed Exchange.
-* It is advisable to never store any coins (Bitcoin or Titcoin) on cryptocurrency exchanges longer than possible. You should always store your coins in a software wallet on your own PC or mobile phone, where you have full control over it. Similar to the Titcoin wallet, there are also software wallets for Bitcoin.
+* It is advisable to never store any coins (Bitcoin or Titcoin) on cryptocurrency exchanges longer than necessary. You should always store your coins in a software wallet on your own PC or mobile phone, where you have full control over it. Similar to the Titcoin wallet, there are also software wallets for Bitcoin, for example Electrum or various mobile apps.
