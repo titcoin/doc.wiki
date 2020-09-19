@@ -1,5 +1,3 @@
-# Trading Titcoin
-
 In this article, you will learn how to buy and sell Titcoin for real money.
 
 Buying and selling Titcoin is a two-step process:
