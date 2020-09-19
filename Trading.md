@@ -11,7 +11,7 @@ In the following, we will go through the process of _buying_ Titcoin - selling T
 
 ## Step 1: Buying Bitcoin using fiat
 
-First, as a beginner you should understand that it is _not_ necessary to purchase an _entire_ Bitcoin (over $10,000 USD). People usually buy only fractions of bitcoins, for example 0.001 Bitcoin. That way, you can even buy or sell some portion of Bitcoin for 50 dollars. Buying very small portions of Bitcoin (e.g. being worth $1) is usually not affordable because sending bitcoins to a different place (step 2) can cost between $0,10 and $5,00
+First, as a beginner you should understand that it is _not_ necessary to purchase an _entire_ Bitcoin (over $10,000 USD). People usually buy only fractions of bitcoins, for example 0.005 Bitcoin. That way, you can even buy or sell some portion of Bitcoin for $50. Buying very small portions of Bitcoin (e.g. being worth $1) is usually not affordable because sending bitcoins (step 2) can cost between $0,10 and $5,00 per transaction.
 
 There are hundreds of sites where you can buy Bitcoin for fiat. Some of the most popular options are:
 
@@ -22,31 +22,37 @@ There are hundreds of sites where you can buy Bitcoin for fiat. Some of the most
 
 This list is necessarily incomplete. Many, but not all Bitcoin exchanges have so-called Know-Your-Customer (KYC) regulations, which means that you have to verify your identity in order to start trading. Privacy-wise this is unproblematic because these sites have millions of customers all around the world and nobody knows what you are going to do with your bitcoins. ;)
 
+1. Create an account at a Bitcoin exchange of your choice
+2. Go through the verification procedures
+3. Buy some Bitcoin.
+
 ## Step 2: Transfer your bitcoins to the altcoin exchange
 
-After you have bought some portion of Bitcoin, you can transfer them to an altcoin exchange where Titcoin can be traded for Bitcoin. Right now, this is only possible on one site:
+After you have bought some portion of Bitcoin, you can transfer it to an altcoin exchange where Titcoin can be traded for Bitcoin. Right now, there is only one option for this: Unnamed Exchange (https://www.unnamed.exchange).
 
-* Unnamed Exchange: https://www.unnamed.exchange
-
-In order to do so, you have to create an account on Unnamed Exchange. Unlike Bitcoin exchanges, this site does not require any personal details and the sign-up is done in a minute.
+In order to do so, you have to create an account on Unnamed Exchange. Unlike Bitcoin exchanges, this site does not require any personal details and signing up can be done in a minute.
 
 1. Create an account on https://www.unnamed.exchange and sign in
-2. Go to your profile (top left corner) and select "Deposit"
+2. Go to your profile (top right corner) and select "Deposit"
 3. Click on New Deposit and select "Bitcoin (BTC)".
-4. After clicking "Next", you will see your Bitcoin deposit address, starting with "bc1". Copy this address.
+4. After clicking "Next", you will see your Bitcoin deposit address, starting with "bc1...". Copy this address.
 
-Now, we want to send the bitcoins that you have bought in step 1 to Unnamed Exchange. Depending on the Bitcoin exchange you chose, there will be a menu called "Withdrawal" somewhere. Initiating a Bitcoin withdrawal will ask you for a destination address. Insert your bitcoin address from Unnamed Exchange here and confirm the withdrawal.
+Now, we want to send the bitcoins that you have bought in step 1 to Unnamed Exchange. Depending on the Bitcoin exchange you are using, there will be a menu called "Withdrawal" somewhere. Initiating a Bitcoin withdrawal will ask you for a destination address. Insert your bitcoin address from Unnamed Exchange here and confirm the withdrawal.
 
-Switching back to Unnamed Exchange, after some time (10-30 minutes) you will see your Bitcoin transaction appearing in the Deposits menu. As soon as it says "Confirmed", you are ready to buy Titcoin!
+Back on Unnamed Exchange, after some time (10-30 minutes) you will see your Bitcoin transaction appearing in the Deposits menu. As soon as it says "Confirmed", you are ready to buy Titcoin!
 
 ## Step 3: Buy Titcoin using Bitcoin
 
-When buying titcoins, you always buy them from other Titcoin users who also use Unnamed Exchange! Go to the Titcoin market on UE: https://www.unnamed.exchange/Exchange/Basic?market=TIT_BTC
+Trading Bitcoin for Titcoin on Unnamed Exchange works the following way: Users can post buy and sell offers on the exchange, given a certain price and amount of coins. Other users can either accept these offers and initiate the trade, or post a new offer themselves.
 
-At the bottom, you will see menus for buying and selling TIT. Clicking on an offer at the bottom will automatically fill in the right numbers.
+To see the Titcoin market offers on Unnamed Exchange, go to https://www.unnamed.exchange/Exchange/Basic?market=TIT_BTC
+
+At the bottom, you will see menus for buying and selling TIT. Clicking on an offer at the bottom will automatically fill in the right numbers in the formulas:
 
 * "Amount" is the number of titcoins that you are buying
 * "Total" is the amount of Bitcoin that you are paying.
+
+In general, you should always choose the best/cheapest offer, which appears at the top of the list. If the offer is larger than what you want to buy or what your balance allows, you can either click on your balance to fill in the maximum amount that you can buy, or manually fill in the amount of titcoins that you want to buy in the formula.
 
 When you have made the decision to make the trade, click on "Buy TIT".
 
