@@ -47,7 +47,7 @@ Trading Bitcoin for Titcoin on Unnamed Exchange works the following way: Users c
 
 To see the Titcoin market offers on Unnamed Exchange, go to https://www.unnamed.exchange/Exchange/Basic?market=TIT_BTC
 
-At the bottom, you will see menus for buying and selling TIT. Clicking on an offer at the bottom will automatically fill in the right numbers in the formulas:
+At the bottom, you will see menus for buying and selling TIT. Clicking on a sell offer at the bottom right will automatically fill in the right numbers in the formulas:
 
 * "Amount" is the number of titcoins that you are buying
 * "Total" is the amount of Bitcoin that you are paying.
