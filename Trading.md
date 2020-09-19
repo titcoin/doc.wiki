@@ -9,6 +9,8 @@ Buying and selling Titcoin is a two-step process:
 
 In the following, we will go through the process of _buying_ Titcoin - selling Titcoin follows exactly the same process, just the other way round.
 
+To get an overview of the price for 1 titcoin on different altcoin exchanges, you can use this site: https://www.coingecko.com/en/coins/titcoin
+
 ## Step 1: Buying Bitcoin using fiat
 
 First, as a beginner you should understand that it is _not_ necessary to purchase an _entire_ Bitcoin (over $10,000 USD). People usually buy only fractions of bitcoins, for example 0.005 Bitcoin. That way, you can even buy or sell some portion of Bitcoin for $50. Buying very small portions of Bitcoin (e.g. being worth $1) is usually not affordable because sending bitcoins (step 2) can cost between $0,10 and $5,00 per transaction.
