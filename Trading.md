@@ -18,7 +18,7 @@ There are hundreds of sites where you can buy Bitcoin for fiat. Some of the most
 * Binance (https://www.binance.com/en)
 * Kraken (https://www.kraken.com/)
 * CoinBase (https://www.coinbase.com/)
-* LocalBitcoins https://localbitcoins.com/
+* LocalBitcoins (https://localbitcoins.com/)
 
 This list is necessarily incomplete. Many, but not all Bitcoin exchanges have so-called Know-Your-Customer (KYC) regulations, which means that you have to verify your identity in order to start trading. Privacy-wise this is unproblematic because these sites have millions of customers all around the world and nobody knows what you are going to do with your bitcoins. ;)
 
