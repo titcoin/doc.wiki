@@ -7,7 +7,7 @@ Buying and selling Titcoin is a two-step process:
 
 In the following, we will go through the process of _buying_ Titcoin - selling Titcoin follows exactly the same process, just the other way round.
 
-To get an overview of the price for 1 titcoin on different altcoin exchanges, you can use this site: https://www.coingecko.com/en/coins/titcoin
+To see the price of one titcoin on different altcoin exchanges, you can use this site: https://www.coingecko.com/en/coins/titcoin
 
 ## Step 1: Buying Bitcoin using fiat
 
