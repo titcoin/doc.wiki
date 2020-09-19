@@ -11,7 +11,7 @@ In the following, we will go through the process of _buying_ Titcoin - selling T
 
 ## Step 1: Buying Bitcoin using fiat
 
-First, as a beginner you should understand that it is _not_ necessary to purchase an _entire_ Bitcoin (over $10,000 USD). People usually buy only fractions of bitcoins, for example 0,001 Bitcoin. That way, you can even buy or sell some portion of Bitcoin for 50 dollars. Buying very small portions of Bitcoin (e.g. being worth $1) is usually not affordable because sending bitcoins to a different place (step 2) can cost between $0,10 and $5,00
+First, as a beginner you should understand that it is _not_ necessary to purchase an _entire_ Bitcoin (over $10,000 USD). People usually buy only fractions of bitcoins, for example 0.001 Bitcoin. That way, you can even buy or sell some portion of Bitcoin for 50 dollars. Buying very small portions of Bitcoin (e.g. being worth $1) is usually not affordable because sending bitcoins to a different place (step 2) can cost between $0,10 and $5,00
 
 There are hundreds of sites where you can buy Bitcoin for fiat. Some of the most popular options are:
 
