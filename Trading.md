@@ -1,9 +1,9 @@
-In this article, you will learn how to buy and sell Titcoin for real money.
+In this article, you will learn how to buy and sell titcoins.
 
-Buying and selling Titcoin is a two-step process:
+Buying and selling Titcoin for real money is a two-step process:
 
-* Trade Bitcoin for real ("fiat") money on a _Bitcoin exchange_
 * Trade Bitcoin for Titcoin on an _altcoin exchange_
+* Trade Bitcoin for real ("fiat") money on a _Bitcoin exchange_
 
 To see the price of one titcoin on different altcoin exchanges, you can use this site: https://www.coingecko.com/en/coins/titcoin
 
