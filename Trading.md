@@ -35,9 +35,9 @@ In order to do so, you have to create an account on Unnamed Exchange. Unlike Bit
 1. Create an account on https://www.unnamed.exchange and sign in
 2. Go to your profile (top right corner) and select "Deposit"
 3. Click on New Deposit and select "Bitcoin (BTC)".
-4. After clicking "Next", you will see your Bitcoin deposit address, starting with "bc1...". Copy this address.
+4. After clicking "Next", you will see a Bitcoin deposit address, starting with "bc1...". Copy this address.
 
-Now, we want to send the bitcoins that you have bought in step 1 to Unnamed Exchange. Depending on the Bitcoin exchange you are using, there will be a menu called "Withdrawal" somewhere. Initiating a Bitcoin withdrawal will ask you for a destination address. Insert your bitcoin address from Unnamed Exchange here and confirm the withdrawal.
+Now, we want to send the bitcoins that you have bought in step 1 to Unnamed Exchange. Depending on the Bitcoin exchange you are using, there will be a menu called "Withdrawal" somewhere. Initiating a Bitcoin withdrawal will ask you for a destination address. Insert your Bitcoin address from Unnamed Exchange here and confirm the withdrawal.
 
 Back on Unnamed Exchange, after some time (10-30 minutes) you will see your Bitcoin transaction appearing in the Deposits menu. As soon as it says "Confirmed", you are ready to buy Titcoin!
 
@@ -78,9 +78,10 @@ The process of selling Titcoin is simply the reverse of what we have just done:
 
 1. Create an account at a Bitcoin exchange of your choice in order to sell Bitcoin for fiat money.
 2. Create an account on Unnamed Exchange (https://www.unnamed.exchange) in order to sell Titcoin for Bitcoin.
-3. Transfer your titcoins from your wallet to Unnamed Exchange by creating a new Titcoin deposit on UE. Copy the deposit address to your Titcoin wallet and send the coins to UE via the send menu.
+3. Start a new Titcoin deposit on Unnamed Exchange in order to get a deposit address. Go to the send menu in the Titcoin wallet and insert the deposit address in the "Pay to" field.
+4. Wait until your Titcoin deposit has been confirmed on UE. For security reasons it will take between 1 and 3 days until your Titcoin deposit is fully confirmed (1440 confirmations).
 4. Go to the Titcoin market (https://www.unnamed.exchange/Exchange/Basic?market=TIT_BTC) and sell your titcoins for Bitcoin
-5. Create a new deposit on your Bitcoin exchange in order to generate a Bitcoin address. Start a new Bitcoin withdrawal on UE and insert your Bitcoin exchange address.
+5. Start a new Bitcoin deposit on your Bitcoin exchange in order to get a deposit address. Start a new Bitcoin withdrawal on UE and insert the deposit address in the "Address" field.
 6. Sell Bitcoin for fiat money on your Bitcoin exchange.
 7. Transfer the money from the Bitcoin exchange to your bank account or credit card.
 
