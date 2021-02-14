@@ -2,13 +2,13 @@
 
 Welcome to the Titcoin Wiki! Here you can find all the important resources and tutorials about Titcoin.
 
-* Learn more about Titcoin
-  * On the About page of our homepage: https://titcoin.github.io/about/
-  * On Bitcointalk: https://bitcointalk.org/index.php?topic=5018869.0
-  * On Wikipedia (might be wrong or outdated): https://en.wikipedia.org/wiki/Titcoin
-* Join the Titcoin community: https://titcoin.github.io/community/
-* Learn how to use the Titcoin wallet: https://github.com/titcoin/doc/wiki/Using-Titcoin
-* Learn how to buy and sell titcoins: https://github.com/titcoin/doc/wiki/Trading
+* Learn more about Titcoin:
+  * [About page on the homepage](https://titcoin.github.io/about/)
+  * [Bitcointalk ANN](https://bitcointalk.org/index.php?topic=5018869.0)
+  * [Wikipedia](https://en.wikipedia.org/wiki/Titcoin) (might be wrong or outdated)
+* [Join the Titcoin community](https://titcoin.github.io/community/)
+* [Learn how to use the Titcoin wallet](https://github.com/titcoin/doc/wiki/Using-Titcoin)
+* [Learn how to buy and sell titcoins](https://github.com/titcoin/doc/wiki/Trading)
 
 There is more information in this wiki, which you can find via the table of contents on the right side.
 
