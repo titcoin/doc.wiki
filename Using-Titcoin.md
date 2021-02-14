@@ -4,7 +4,7 @@ Titcoin is a cryptocurrency like Bitcoin. It is entirely run by its users, witho
 
 ## Download
 
-You can download the wallet from our homepage: https://titcoin.github.io/#download
+You can download the wallet from our homepage: https://titcoin.github.io/download/
 
 The wallet is available for Windows, Mac OS and Linux. Windows users have the option to download a full installer (which creates desktop icons etc.) or download the standalone wallet which can be run without installation.
 
