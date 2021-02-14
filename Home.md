@@ -1,12 +1,20 @@
 # Titcoin Wiki
 
-You can find basic information about Titcoin (including our community links) on the homepage: https://titcoin.github.io/
+Welcome to the Titcoin Wiki! Here you can find all the important resources and tutorials about Titcoin.
 
-For a tutorial for using Titcoin, click here: https://github.com/titcoin/doc/wiki/Using-Titcoin
+* Learn more about Titcoin
+  * On the About page of our homepage: https://titcoin.github.io/about/
+  * On Bitcointalk: https://bitcointalk.org/index.php?topic=5018869.0
+  * On Wikipedia (might be wrong or outdated): https://en.wikipedia.org/wiki/Titcoin
+* Join the Titcoin community: https://titcoin.github.io/community/
+* Learn how to use the Titcoin wallet: https://github.com/titcoin/doc/wiki/Using-Titcoin
+* Learn how to buy and sell titcoins: https://github.com/titcoin/doc/wiki/Trading
 
-To learn how to buy and sell titcoins, see https://github.com/titcoin/doc/wiki/Trading
+There is more information in this wiki, which you can find via the table of contents on the right side.
 
 ## Verification
+
+Some sites allow you to verify yourself in order to get additional perks.
 
 ### How to get verified on Reddit?
 
