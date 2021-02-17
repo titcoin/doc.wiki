@@ -1,0 +1,30 @@
+Cryptocurrency exchanges that Titcoin is listed on. For a volume and price comparison, please visit https://www.coingecko.com/en/coins/titcoin
+
+As always, please do not trust exchanges - only trade amounts that you can afford to lose and do not store more coins on exchanges then necessary! Exchanges frequently get hacked, go out of business or simply steal their user's money. You have been warned...
+
+## Unnamed Exchange
+
+https://www.unnamed.exchange/
+
+Small crypto exchange with mixed reputation. Allows trading against several base currencies, for example:
+
+* https://www.unnamed.exchange/Exchange/Basic?market=TIT_BTC
+* https://www.unnamed.exchange/Exchange/Basic?market=TIT_LTC
+* https://www.unnamed.exchange/Exchange/Basic?market=TIT_DOGE
+* ...
+
+## Yobit
+
+Mid-size crypto exchange with bad reputation. Yobit is know for scamming their users. They haven't updated their Titcoin wallet since 2014 and Titcoin deposits & withdrawals are usually disabled. You really should not use this one!
+
+* https://yobit.net/en/trade/TIT/BTC
+* https://yobit.net/en/trade/TIT/DOGE
+* https://yobit.net/en/trade/TIT/USD
+* https://yobit.net/en/trade/TIT/RUR
+* ...
+
+## BitSails
+
+We know nothing about this exchange, nobody has ever heard of it. You can try it and see if it works!
+
+* https://www.bitsails.com/market?MarketName=BTC-TIT
