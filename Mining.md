@@ -8,6 +8,18 @@ List of Titcoin mining pools. Also check out https://miningpoolstats.stream/titc
 * https://zergpool.com
 * https://aminingpool.com/
 
+## Client version
+
+If you are running a pool or are solo mining, you have to make sure that you are running the latest version of the Titcoin client. Go to https://github.com/titcoin/titcoin/releases to see what the most recent release version is!
+
+In order to find out what version of the Titcoin client you are currently running, there are several options:
+
+* If you are running the graphical wallet:
+  * The version will show up on the splash screen during startup
+  * Go to Help -> Debug window -> Look at the "Client version"
+* Start the program (`titcoind` or `titcoin-qt`) using the `-version` switch on the command line
+* Use the `getnetworkinfo` RPC call, look at the `version` or `subversion` field.
+
 ## Solo mining (mini tutorial)
 
 1. Download BFGMiner: http://bfgminer.org/
