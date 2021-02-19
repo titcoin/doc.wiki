@@ -10,7 +10,7 @@ List of Titcoin mining pools. Also check out https://miningpoolstats.stream/titc
 
 ## Client version
 
-If you are running a pool or are solo mining, you have to make sure that you are running the latest version of the Titcoin client. Go to https://github.com/titcoin/titcoin/releases to see what the most recent release version is!
+If you are running a pool or are solo mining, you have to make sure that you are running the latest version of the Titcoin client. Go to https://github.com/titcoin/titcoin/releases to see what the most recent version is!
 
 In order to find out what version of the Titcoin client you are currently running, there are several options:
 
