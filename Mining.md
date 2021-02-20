@@ -7,6 +7,11 @@ List of Titcoin mining pools. Also check out https://miningpoolstats.stream/titc
 * https://grosscrypto.com/
 * https://zergpool.com
 * https://aminingpool.com/
+* https://pool.alphax.pro/#tit
+
+## Explorers
+
+* https://aminingpool.com/explorer/TIT
 
 ## Client version
 
