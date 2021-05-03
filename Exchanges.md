@@ -6,7 +6,7 @@ As always, please do not trust exchanges - only trade amounts that you can affor
 
 https://www.unnamed.exchange/
 
-Small crypto exchange with mixed reputation. Allows trading against several base currencies, for example:
+Small crypto exchange with mixed reputation. Use at your own risk! Allows trading against several base currencies, for example:
 
 * https://www.unnamed.exchange/Exchange/Basic?market=TIT_BTC
 * https://www.unnamed.exchange/Exchange/Basic?market=TIT_LTC
