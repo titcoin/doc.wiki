@@ -17,7 +17,7 @@ Small crypto exchange with mixed reputation. Use at your own risk! Allows tradin
 
 https://yobit.net/
 
-Mid-size crypto exchange with bad reputation. Yobit is know for scamming their users. They haven't updated their Titcoin wallet since 2014 and Titcoin deposits & withdrawals are usually disabled. You really should not use this one!
+Mid-size crypto exchange with bad reputation. Yobit is know for scamming their users. They haven't updated their Titcoin wallet since 2014 and Titcoin deposits & withdrawals are usually disabled. You really should NOT use this one!
 
 * https://yobit.net/en/trade/TIT/BTC
 * https://yobit.net/en/trade/TIT/DOGE
