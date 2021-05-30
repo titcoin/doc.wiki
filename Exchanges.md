@@ -6,7 +6,7 @@ As always, please do not trust exchanges - only trade amounts that you can affor
 
 https://www.exbitron.com
 
-New cryptocurrency exchange, no reputation yet (neither good nor bad). ([Bitcointalk ANN](https://bitcointalk.org/index.php?topic=5337902.0))
+New cryptocurrency exchange, no reputation yet (neither good nor bad). No KYC. ([Bitcointalk ANN](https://bitcointalk.org/index.php?topic=5337902.0))
 
 * TIT/BTC : https://www.exbitron.com/trading/titbtc
 * TIT/DOGE : https://www.exbitron.com/trading/titdoge
@@ -17,7 +17,7 @@ New cryptocurrency exchange, no reputation yet (neither good nor bad). ([Bitcoin
 
 https://www.unnamed.exchange/
 
-Small crypto exchange with mixed reputation. Use at your own risk! Allows trading against several base currencies, for example:
+Small crypto exchange with mixed reputation. No KYC. Use at your own risk! Allows trading against several base currencies, for example:
 
 * https://www.unnamed.exchange/Exchange/Basic?market=TIT_BTC
 * https://www.unnamed.exchange/Exchange/Basic?market=TIT_LTC
@@ -28,7 +28,7 @@ Small crypto exchange with mixed reputation. Use at your own risk! Allows tradin
 
 https://yobit.net/
 
-Mid-size crypto exchange with bad reputation. Yobit is know for scamming their users. They haven't updated their Titcoin wallet since 2014 and Titcoin deposits & withdrawals are usually disabled. You really should NOT use this one!
+Mid-size crypto exchange with bad reputation. No KYC. Yobit is know for scamming their users. They haven't updated their Titcoin wallet since 2014 and Titcoin deposits & withdrawals are usually disabled. You really should NOT use this one!
 
 * https://yobit.net/en/trade/TIT/BTC
 * https://yobit.net/en/trade/TIT/DOGE
