@@ -28,9 +28,9 @@ This list is necessarily incomplete. There might also be Bitcoin exchanges that 
 
 ## Step 2: Transfer your bitcoins to the altcoin exchange
 
-After you have bought a portion of Bitcoin, you can transfer it to an *altcoin exchange* where Titcoin can be traded for Bitcoin. Right now, the only exchange that works is Unnamed Exchange (https://www.unnamed.exchange). Use it at your own risk! For an overview of our current exchanges, see https://github.com/titcoin/doc/wiki/Exchanges
+After you have bought a portion of Bitcoin, you can transfer it to an *altcoin exchange* where Titcoin can be traded for Bitcoin. In this guide, we will focus on Unnamed Exchange (https://www.unnamed.exchange). For an overview of our current exchanges, see https://github.com/titcoin/doc/wiki/Exchanges
 
-In order to do so, you have to create an account on Unnamed Exchange. Unlike Bitcoin exchanges, this site does not require any personal details and signing up can be done in a minute.
+In order to transfer your bitcoin, you have to create an account on Unnamed Exchange. Unlike Bitcoin exchanges, this site does not require any personal details and signing up can be done in a minute.
 
 1. Create an account on https://www.unnamed.exchange and sign in
 2. Go to your profile (top right corner) and select "Deposit"
