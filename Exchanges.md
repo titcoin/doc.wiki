@@ -2,6 +2,17 @@ Cryptocurrency exchanges that Titcoin is listed on. For a volume and price compa
 
 As always, please do not trust exchanges - only trade amounts that you can afford to lose and do not store more coins on exchanges then necessary! Exchanges frequently get hacked, go out of business or simply steal their user's money. You have been warned...
 
+## Exbitron
+
+https://www.exbitron.com
+
+New cryptocurrency exchange, no reputation yet (neither good nor bad). ([Bitcointalk ANN](https://bitcointalk.org/index.php?topic=5337902.0))
+
+* TIT/BTC : https://www.exbitron.com/trading/titbtc
+* TIT/DOGE : https://www.exbitron.com/trading/titdoge
+* TIT/LTC : https://www.exbitron.com/trading/titltc
+* TIT/BCH : https://www.exbitron.com/trading/titbch
+
 ## Unnamed Exchange
 
 https://www.unnamed.exchange/
