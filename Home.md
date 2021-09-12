@@ -9,6 +9,7 @@ Welcome to the Titcoin Wiki! Here you can find all the important resources and t
 * [Join the Titcoin community](https://titcoin.github.io/community/)
 * [Learn how to use the Titcoin wallet](https://github.com/titcoin/doc/wiki/Using-Titcoin)
 * [Learn how to buy and sell titcoins](https://github.com/titcoin/doc/wiki/Trading)
+* [Learn how to start mining Titcoin](https://github.com/titcoin/doc/wiki/Mining)
 
 There is more information in this wiki, which you can find via the table of contents on the right side.
 
