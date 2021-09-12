@@ -12,6 +12,10 @@ Welcome to the Titcoin Wiki! Here you can find all the important resources and t
 
 There is more information in this wiki, which you can find via the table of contents on the right side.
 
+## Installation instructions
+
+* Linux: https://github.com/titcoin/doc/wiki/Linux
+
 ## Verification
 
 Some sites allow you to verify yourself in order to get additional perks.
