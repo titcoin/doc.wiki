@@ -11,7 +11,6 @@ List of Titcoin mining pools. Also check out https://miningpoolstats.stream/titc
 
 ## Explorers
 
-* http://explorer.kriptokyng.com:3001/
 * https://aminingpool.com/explorer/TIT
 
 ## Client version
