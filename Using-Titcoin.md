@@ -12,7 +12,9 @@ There is no mobile wallet (Android, iOS) yet, but we are working on it. ;)
 
 ## Installation
 
-After you have downloaded the wallet, just start the downloaded file and follow the instructions. If you are on Mac OS or Linux, the process might be a bit different. If you need help, you can join our [Discord](https://discord.gg/PADaP7s) and use the **#support** channel.
+After you have downloaded the wallet, just start the downloaded file and follow the instructions. If you are on Mac OS, the process might be a bit different. If you need help, you can join our [Discord](https://discord.gg/PADaP7s) and use the **#wallet-support** channel.
+
+For Linux, check out the specific installation instructions here: https://github.com/titcoin/doc/wiki/Linux
 
 ## Synchronization
 
