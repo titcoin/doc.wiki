@@ -5,7 +5,13 @@
   - `sudo tar -xzf titcoin-0.16.3.5.tar.gz -C /usr/local`
 3. If there were no errors, you can remove the .tar.gz tarball now
 
-Usage:
+Troubleshooting:
+
+* Make sure that `/usr/local/bin` is included in your PATH variable (check `echo $PATH`)
+* Make sure that `/usr/local/share/man` is included in your man path (check `manpath`)
+
+
+## Usage
 
 * Run `titcoin-qt` from the command line to open the graphical Titcoin wallet (or create a desktop shortcut for this command)
 * Run `titcoind` to start the Titcoin daemon. Optionally, create a systemd unit file for it to start automatically.
@@ -13,11 +19,10 @@ Usage:
 * Use `man titcoind`/`man titcoin-cli` etc. to get a list of command line options
 * Use `titcoin-cli help` to get a list of RPC commands supported by a running `titcoind` instance
 
-Troubleshooting:
+## Updating Titcoin
 
-* Make sure that `/usr/local/bin` is included in your PATH variable (check `echo $PATH`)
-* Make sure that `/usr/local/share/man` is included in your man path (check `manpath`)
+Just follow the above instructions for installing Titcoin, it will overwrite the existing Titcoin files automatically.
 
-## Uninstalling Titcoin on Linux
+## Uninstalling Titcoin
 
-Run `sudo find /usr/local -name '*titcoin*' -delete`.
+Run `sudo find /usr/local -name '*titcoin*' -delete`
