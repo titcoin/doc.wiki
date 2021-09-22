@@ -1,4 +1,4 @@
-Cryptocurrency exchanges that Titcoin is listed on. For a volume and price comparison, please visit https://www.coingecko.com/en/coins/titcoin
+This page contains the most up-to-date information about current Titcoin exchanges. Please check out this page from time to time, because coin trackers like CoinMarketCap, CoinGecko etc. are unfortunately notorious for not updating the information of smaller coins, or having demands for example regarding the trading volume which cannot be satisfied by small projects.
 
 As always, please do not trust exchanges - only trade amounts that you can afford to lose and do not store more coins on exchanges then necessary! Exchanges frequently get hacked, go out of business or simply steal their user's money. You have been warned...
 
