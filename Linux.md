@@ -1,6 +1,6 @@
 ## Installing Titcoin on Linux
 
-1. Download the current release tarball (.tar.gz) from https://titcoin.github.io/download/
+1. Download the current release tarball (.tar.gz) from https://titcoin.github.io/
 2. Execute the following to install the wallet on your system in /usr/local:
   - `sudo tar -xzf titcoin-0.16.3.5.tar.gz -C /usr/local`
 3. If there were no errors, you can remove the .tar.gz tarball now
