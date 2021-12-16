@@ -2,12 +2,14 @@
 
 Welcome to the Titcoin Wiki! Here you can find all the important resources and tutorials about Titcoin.
 
+If you are new here, please download the Titcoin wallet from https://titcoinwallet.org/ and then [learn how to use the Titcoin wallet](https://github.com/titcoin/doc/wiki/Using-Titcoin)!
+
+If you encounter any problems or have questions, [join the Titcoin community](https://www.titcoinproject.org/community/) and ask whatever comes to your mind. :)
+
 * Learn more about Titcoin:
   * [About page on the homepage](https://titcoin.github.io/about/)
   * [Bitcointalk ANN](https://bitcointalk.org/index.php?topic=5018869.0)
   * [Wikipedia](https://en.wikipedia.org/wiki/Titcoin) (might be wrong or outdated)
-* [Join the Titcoin community](https://titcoin.github.io/community/)
-* [Learn how to use the Titcoin wallet](https://github.com/titcoin/doc/wiki/Using-Titcoin)
 * [Learn how to buy and sell titcoins](https://github.com/titcoin/doc/wiki/Trading)
 * [Learn how to start mining Titcoin](https://github.com/titcoin/doc/wiki/Mining)
 
