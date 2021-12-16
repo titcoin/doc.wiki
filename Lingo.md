@@ -9,7 +9,7 @@ Titcoin uses a special kind of vocabulary that might seem a bit unusual at first
 * **real cum swap** = making a real-life trade of Titcoin for cash, face to face
 * **titty drop** = air drop of free TITs
 * **GRAB** = HODL
-* **ORGASM** = MOON
+* **orgasm** = moon
 * **MAN** = a person who doesn't own TITs
 * **WOMAN** = a person who owns TITs (aka Titcoin holder)
 * **TRANS** = a person who wants to buy or sell TITs
