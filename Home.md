@@ -4,7 +4,7 @@ Welcome to the Titcoin Wiki! Here you can find all the important resources and t
 
 If you are new here, please download the Titcoin wallet from https://titcoinwallet.org/ and then [learn how to use the Titcoin wallet](https://github.com/titcoin/doc/wiki/Using-Titcoin)!
 
-If you encounter any problems or have questions, [join the Titcoin community](https://www.titcoinproject.org/community/) and ask whatever comes to your mind. :) Check out the [Titcoin lingo](https://github.com/titcoin/doc/wiki/Lingo) before, to know what you're up to!
+If you encounter any problems or have questions, [join the Titcoin community](https://www.titcoinproject.org/community/) and ask whatever comes to your mind. :) Check out the [Titcoin lingo](https://github.com/titcoin/doc/wiki/Lingo) before, in order to be prepared!
 
 * Learn more about Titcoin:
   * [About page on the homepage](https://titcoin.github.io/about/)
