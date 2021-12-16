@@ -6,7 +6,7 @@ Titcoin uses a special kind of vocabulary that might seem a bit unusual at first
 * **MAN** = a person who doesn't own TITs
 * **WOMAN** = a person who owns TITs (aka Titcoin holder)
 * **TRANS** = a person who wants to buy or sell TITs
-* **man/woman/trans** = an actual man/woman/transgender person
+* **man/woman/trans** = an actual man/woman/transgender
 * **pump and dump** = casual sex, literally
 * **seed (node)** = a node that spurts the Titcoin blockchain into the internet
 * **cum swap** = atomic swap (exchanging Titcoin for other cryptocurrencies directly on the blockchain)
