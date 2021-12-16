@@ -7,3 +7,7 @@ Titcoin uses a special kind of vocabulary that might seem a bit unusual at first
 * **seed (node)** = a node that spurts the Titcoin blockchain into the internet
 * **cum swap** = atomic swap (exchanging Titcoin for other cryptocurrencies directly on the blockchain)
 * **limp fork** = soft fork (a backwards-compatible change of Titcoin's core functionality)
+* **MAN** = a person who doesn't own TITs
+* **WOMAN** = a person who owns TITs (aka Titcoin holder)
+* **man/woman** = an actual man/woman
+* **GRAB** = HODL
