@@ -2,5 +2,7 @@ Titcoin uses a special kind of vocabulary that might seem a bit unusual at first
 
 * **tits** = TITs (unit of Titcoins)
 * **nipple** or **nips** = smallest unit of Titcoin, similar to "sat" in Bitcoin or "Wei" in Ethereum.
+* **bra** = wallet (a device that holds tits)
 * **limp fork** = soft fork
 * **pump and dump** = casual sex, literally
+* **seed (node)** = a node that spurts the Titcoin blockchain into the internet
