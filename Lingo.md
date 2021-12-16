@@ -6,3 +6,4 @@ Titcoin uses a special kind of vocabulary that might seem a bit unusual at first
 * **limp fork** = soft fork
 * **pump and dump** = casual sex, literally
 * **seed (node)** = a node that spurts the Titcoin blockchain into the internet
+* **cum swap** = atomic swap (exchanging Titcoin for other cryptocurrencies directly on the blockchain)
