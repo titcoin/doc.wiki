@@ -14,7 +14,3 @@ Titcoin uses a special kind of vocabulary that might seem a bit unusual at first
 * **milking** = mining (the process of appending new cocks to the cockchain and receiving tits as a reward)
 * **milker** = miner
 * **limp fork** = soft fork (a backwards-compatible change of Titcoin's core functionality)
-
-In general, there are three ways to acquire tits and fill your bra: Either by growing them (in which case you are a GIRL), by buying them (in which case you are a TRANS), or by witnessing a lot of titty drops (mostly interesting for MEN). Note that unlike in real life, in the world of Titcoin, a MAN can turn into a WOMAN (and vice versa) by doing a cum swap. Once you own tits, you can use them to make other MEN happy by doing some titty drops yourself, making a real cum swap with your friends, or just GRAB them and wait until orgasm.
-
-Note that new bras require some seed to be functional, which usually comes included with your bra but can also be added explicitly if necessary. Get in touch with our community if you need more support!
