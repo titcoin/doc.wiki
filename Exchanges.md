@@ -6,23 +6,13 @@ As always, please do not trust exchanges - only trade amounts that you can affor
 
 https://www.exbitron.com
 
-New cryptocurrency exchange, no reputation yet (neither good nor bad). No KYC. ([Bitcointalk ANN](https://bitcointalk.org/index.php?topic=5337902.0))
+New cryptocurrency exchange, no reputation yet (neither good nor bad). No KYC. ([Bitcointalk ANN](https://bitcointalk.org/index.php?topic=5337902.0)). CURRENTLY IN MAINTENANCE (Last checked: August 2023)
 
 * TIT/BTC : https://www.exbitron.com/trading/titbtc
 * TIT/DOGE : https://www.exbitron.com/trading/titdoge
 * TIT/LTC : https://www.exbitron.com/trading/titltc
 * TIT/BCH : https://www.exbitron.com/trading/titbch
 
-## Unnamed Exchange
-
-https://www.unnamed.exchange/
-
-Small crypto exchange with mixed reputation. No KYC. Use at your own risk! Allows trading against several base currencies, for example:
-
-* https://www.unnamed.exchange/Exchange/Basic?market=TIT_BTC
-* https://www.unnamed.exchange/Exchange/Basic?market=TIT_LTC
-* https://www.unnamed.exchange/Exchange/Basic?market=TIT_DOGE
-* ...
 
 ## Yobit
 
@@ -35,11 +25,3 @@ Mid-size crypto exchange with bad reputation. No KYC. Yobit is know for scamming
 * https://yobit.net/en/trade/TIT/USD
 * https://yobit.net/en/trade/TIT/RUR
 * ...
-
-## BitSails
-
-https://www.bitsails.com/
-
-We know nothing about this exchange, nobody has ever heard of it. You can try it and see if it works!
-
-* https://www.bitsails.com/market?MarketName=BTC-TIT
